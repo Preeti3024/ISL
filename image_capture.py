@@ -4,6 +4,7 @@ import cv2
 import os
 import imagePreprocessingUtils as ipu
 
+
 CAPTURE_FLAG = False
 
 
